@@ -2,7 +2,7 @@
 
 Portfólio profissional de **Fred Joaquim**, desenvolvedor Full Stack Java em formação, que também cria sites e landing pages para negócios e profissionais autônomos.
 
-🔗 **Online:** https://fredjoaquim.github.io/Portifolio-web/
+🔗 **Online:** https://fredjoaquim.github.io/Portfolio-web/
 
 ---
 
